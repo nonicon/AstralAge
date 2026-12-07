@@ -1,0 +1,5 @@
+still-*.png
+test_*.png
+render.log
+video_raw.mp4
+__pycache__/
